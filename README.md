@@ -23,4 +23,4 @@ node solutions.js
 
 ## Video Explanation
 
-[Link to video explanation of 5 problems]
+[\[Link to video explanation of 5 problems\]](https://drive.google.com/file/d/1VledISdFjbSkgX8VdRYCN6T-gpn6NDoJ/view?usp=sharing)
