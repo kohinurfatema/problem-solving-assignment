@@ -13,7 +13,7 @@ function reverseString(str) {
 // Problem 2: Count Vowels in a String
 // ============================================
 function countVowels(str) {
-    const vowels = "aeiouAEIOU";
+    const vowels = "aeiouAEIOU";                       
     let count = 0;
     for (let char of str) {
         if (vowels.includes(char)) {
